@@ -1122,3 +1122,12 @@
 {"run_id":"2026-11-29","cluster_hash":"9a7077876c3b6060","rank":7,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-11-29","cluster_hash":"ac7ea783103c2db2","rank":8,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-11-29","cluster_hash":"68f8176c6198e1a1","rank":9,"balance_note":null,"status":"published","reason":null,"fold_reason":"School explosion in eastern Afghanistan kills 10 and wounds 110, devastating local community and disrupting education for thousands."}
+{"run_id":"2026-11-30","cluster_hash":"c57e96fb0a5ca2cd","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"be29964f93732c0c","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"49bf8fda39c2a697","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"5e5e5e5127a4930b","rank":4,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"9b075d475147c2e9","rank":5,"balance_note":"No source labeled lean-right covered this story.","status":"dropped","reason":"draft malformed after two attempts","fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"4ef55c309cd541a2","rank":6,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"9af4b1586ac6ad45","rank":7,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"a93c0062b6c7c319","rank":8,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-11-30","cluster_hash":"15eb816d7c04f3c0","rank":9,"balance_note":"No source labeled lean-left or lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Dozens killed in Myanmar military strikes on wedding venue and school, with immediate loss of life and trauma for families and community members."}
