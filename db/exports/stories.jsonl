@@ -1149,3 +1149,12 @@
 {"run_id":"2026-12-02","cluster_hash":"5edb3e00b5024cfe","rank":7,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-02","cluster_hash":"abbeeba3e90942a6","rank":8,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-02","cluster_hash":"dbda20e6e734476e","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (1)","fold_reason":"First projected population decline in over a century due to Trump's immigration crackdown, threatening healthcare, economic stability, and social cohesion for millions."}
+{"run_id":"2026-12-03","cluster_hash":"d338992aaf91b5aa","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"cbe6919b638cdfba","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"6f5bfe9a1a80b8e3","rank":3,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"79575a2f7ed9f636","rank":4,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"f40a5a9d971bff3b","rank":5,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"5ae92bcdf2a1933a","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"beed12df63f29eb8","rank":7,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"f14a69fba719b6ed","rank":8,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-03","cluster_hash":"ff964b898ea72404","rank":9,"balance_note":"No source labeled lean-left or lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (0)","fold_reason":"Infant's death from congenital measles highlights preventable public health crisis and risks of vaccine hesitancy."}
