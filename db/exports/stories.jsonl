@@ -1158,3 +1158,12 @@
 {"run_id":"2026-12-03","cluster_hash":"beed12df63f29eb8","rank":7,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-03","cluster_hash":"f14a69fba719b6ed","rank":8,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-03","cluster_hash":"ff964b898ea72404","rank":9,"balance_note":"No source labeled lean-left or lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (0)","fold_reason":"Infant's death from congenital measles highlights preventable public health crisis and risks of vaccine hesitancy."}
+{"run_id":"2026-12-04","cluster_hash":"cb49d8db24d86c92","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"73f6c8b36bd7d8cd","rank":2,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"8b22df0f9c713420","rank":3,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"b81a87d40b3c1ac5","rank":4,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"b61150206bb36283","rank":5,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"6c8248c997ce1644","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"865025491e944c9b","rank":7,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"44883f712dd6d39e","rank":8,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-04","cluster_hash":"db55aabc1146c511","rank":9,"balance_note":"No source labeled lean-left or lean-right or left covered this story.","status":"published","reason":null,"fold_reason":"Russia's attacks on Kyiv's infrastructure and civilians disrupt essential services, endangering thousands during a harsh winter."}
