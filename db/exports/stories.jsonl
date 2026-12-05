@@ -1167,3 +1167,12 @@
 {"run_id":"2026-12-04","cluster_hash":"865025491e944c9b","rank":7,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-04","cluster_hash":"44883f712dd6d39e","rank":8,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-04","cluster_hash":"db55aabc1146c511","rank":9,"balance_note":"No source labeled lean-left or lean-right or left covered this story.","status":"published","reason":null,"fold_reason":"Russia's attacks on Kyiv's infrastructure and civilians disrupt essential services, endangering thousands during a harsh winter."}
+{"run_id":"2026-12-05","cluster_hash":"7997eb1723311b09","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"00a9485ba97e3162","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"3d2dd7dd43544bf1","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"ae3881bb2c9cbcee","rank":4,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"96c8501d5fda306d","rank":5,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"75138336c0215266","rank":6,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"8263aaef0d915e48","rank":7,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"32eb0c36f66629b9","rank":8,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-05","cluster_hash":"cd8ebad4d32988da","rank":9,"balance_note":"No source labeled lean-left or lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Australian grocery giant Woolworths misled customers with fake discounts, court rules (financial harm to thousands of consumers)"}
