@@ -1176,3 +1176,12 @@
 {"run_id":"2026-12-05","cluster_hash":"8263aaef0d915e48","rank":7,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-05","cluster_hash":"32eb0c36f66629b9","rank":8,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-05","cluster_hash":"cd8ebad4d32988da","rank":9,"balance_note":"No source labeled lean-left or lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Australian grocery giant Woolworths misled customers with fake discounts, court rules (financial harm to thousands of consumers)"}
+{"run_id":"2026-12-06","cluster_hash":"b750cfe949729368","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"859b57563cec1bc5","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"3ee9cd8c6a375b41","rank":3,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"49acfb094241c27a","rank":4,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"43aa7613136a2b4d","rank":5,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"66ab2ebed634eda1","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"5014352226135cad","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"613349a89f9474f5","rank":8,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-06","cluster_hash":"229cc0b8c3324b1a","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (1)","fold_reason":"26 killed in China after truck catches fire in expressway tunnel, sparking safety concerns and economic disruption."}
