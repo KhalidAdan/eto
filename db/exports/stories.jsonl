@@ -1194,3 +1194,12 @@
 {"run_id":"2026-12-07","cluster_hash":"d87d467f3ab23422","rank":7,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-07","cluster_hash":"06a9fedaa36509cc","rank":8,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-07","cluster_hash":"229cc0b8c3324b1a","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (1)","fold_reason":"A fire in a Chinese traffic tunnel kills 26 people, highlighting deadly risks in infrastructure and prompting safety reforms."}
+{"run_id":"2026-12-08","cluster_hash":"7c5b679d2bf9a918","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"68f5971803acf9cc","rank":2,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"520f19bb6c195c47","rank":3,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"ecc29db4d4d062ac","rank":4,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"3be2233581b0dacc","rank":5,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"ed15b764f5c6aee0","rank":6,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"eb9043af0b7aa22c","rank":7,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"4b391dbb31f80d98","rank":8,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-08","cluster_hash":"05e1c9a30fa5e015","rank":9,"balance_note":"No source labeled center or lean-left or lean-right or left covered this story.","status":"published","reason":null,"fold_reason":"Islamist attacks on Christians in Nigeria kill nearly 100, escalating religious violence and threatening regional stability."}
