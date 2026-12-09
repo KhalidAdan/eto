@@ -1203,3 +1203,12 @@
 {"run_id":"2026-12-08","cluster_hash":"eb9043af0b7aa22c","rank":7,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-08","cluster_hash":"4b391dbb31f80d98","rank":8,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-08","cluster_hash":"05e1c9a30fa5e015","rank":9,"balance_note":"No source labeled center or lean-left or lean-right or left covered this story.","status":"published","reason":null,"fold_reason":"Islamist attacks on Christians in Nigeria kill nearly 100, escalating religious violence and threatening regional stability."}
+{"run_id":"2026-12-09","cluster_hash":"bd52f6f157be1aef","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"3e8f3ed9aa566882","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"d56a46e2a6646c3a","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"52e173423dd23e7c","rank":4,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"2befd5d0524067e2","rank":5,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"f5708b4a5dea2771","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"3f974c4d047890d9","rank":7,"balance_note":null,"status":"dropped","reason":"failed verification: quote not found in any account: \"fashion a wrecking ball\"; quote not found in any account: \"fashioning a wrecking ball\"; quote not found in any account: \"throwing a few punches\"","fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"d69f899630cd532b","rank":8,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-09","cluster_hash":"edbaaca779ff6f43","rank":9,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":"Cyberattacks on the State Department and major companies risk exposing sensitive data, threatening national security and personal privacy for millions."}
