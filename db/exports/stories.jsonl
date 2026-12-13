@@ -1239,3 +1239,12 @@
 {"run_id":"2026-12-12","cluster_hash":"d024b0ec2b4c7417","rank":7,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-12","cluster_hash":"91fbf0fc8002e67b","rank":8,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-12","cluster_hash":"3d4f13697301fe73","rank":9,"balance_note":"No source labeled center or lean-left or lean-right covered this story.","status":"published","reason":null,"fold_reason":"Cyberattacks disrupting government websites threaten public safety, data security, and access to essential services for millions."}
+{"run_id":"2026-12-13","cluster_hash":"9ff330a3e937d4f6","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"55c4eaa81f9c567a","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"9e25a5bcecae69d5","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"9b42410ef1a5fa21","rank":4,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"448edfb313ef63d0","rank":5,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"edcffad9653dd801","rank":6,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"0936cb92390945d4","rank":7,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"4d78feefdcfdadd9","rank":8,"balance_note":"No source labeled left or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-13","cluster_hash":"ead2c28fb6b02211","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (1)","fold_reason":"Millions of Americans locked out of retirement accounts face financial insecurity as a cyber incident disrupts access to 401(k) funds."}
