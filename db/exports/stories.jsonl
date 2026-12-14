@@ -1248,3 +1248,12 @@
 {"run_id":"2026-12-13","cluster_hash":"0936cb92390945d4","rank":7,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-13","cluster_hash":"4d78feefdcfdadd9","rank":8,"balance_note":"No source labeled left or right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-13","cluster_hash":"ead2c28fb6b02211","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (1)","fold_reason":"Millions of Americans locked out of retirement accounts face financial insecurity as a cyber incident disrupts access to 401(k) funds."}
+{"run_id":"2026-12-14","cluster_hash":"b946686281e3a49b","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"d59bad8d49b36f53","rank":2,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"9cb4d64f816b3e12","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"3e8a611af80887cd","rank":4,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"9500ae650fef193d","rank":5,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"e51a9d3352661ec2","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"2d30a16c88926825","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"fb12f3658f805a87","rank":8,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-14","cluster_hash":"2a07bb474a76bf59","rank":9,"balance_note":"No source labeled lean-left or lean-right or left or right covered this story.","status":"published","reason":null,"fold_reason":"Dozens trapped in India mine explosion face life-threatening conditions as rescuers battle toxic gas."}
