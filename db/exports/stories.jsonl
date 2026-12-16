@@ -1266,3 +1266,12 @@
 {"run_id":"2026-12-15","cluster_hash":"09d1c7f048ceb540","rank":7,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-15","cluster_hash":"7ae80ac3c9e617ce","rank":8,"balance_note":"No source labeled lean-left or lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-15","cluster_hash":"03fdae6bf525243a","rank":9,"balance_note":"No source labeled center or lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Medicaid fraying under Trump's work rules threatens healthcare access for millions, risking financial and health consequences for vulnerable populations."}
+{"run_id":"2026-12-16","cluster_hash":"ffbf8bca7706cfbd","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"a753ae8aa7af7d5c","rank":2,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"8d903bdc8c041696","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"4ea8d6e681346a8e","rank":4,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"e67bbbf3ed0ebc6b","rank":5,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"0a298a0ffcf36384","rank":6,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"df34aec7db3021bf","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"827790cadd55213e","rank":8,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-16","cluster_hash":"1cbeeb449ec8372a","rank":9,"balance_note":"No source labeled center or lean-right or left or right covered this story.","status":"published","reason":null,"fold_reason":"Thousands displaced by earthquake in northwest China face extreme cold, risking hypothermia and life-threatening conditions without adequate shelter or resources."}
