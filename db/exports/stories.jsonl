@@ -1284,3 +1284,12 @@
 {"run_id":"2026-12-17","cluster_hash":"e22a57891d86956c","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-17","cluster_hash":"9ab6ae332124c183","rank":8,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-17","cluster_hash":"0699384e95ed7c7c","rank":9,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":"Revoking decades-long protections for Sudanese immigrants risks deporting thousands, endangering their livelihoods and families amid ongoing civil war."}
+{"run_id":"2026-12-18","cluster_hash":"f78b7a440612ca92","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"4076286ee86ca674","rank":2,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"dcd0c4483301f7bb","rank":3,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"d5288dd50414ad9b","rank":4,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"e3e2f9a04998c55e","rank":5,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"2db33267e0c3dcd0","rank":6,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"f517321382a79fba","rank":7,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"451eb3a75a486134","rank":8,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-18","cluster_hash":"f613da4fdc55d3a8","rank":9,"balance_note":"No source labeled lean-left or lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (0)","fold_reason":"36 miners killed and 26 still trapped in coal mine explosion, highlighting deadly safety failures in mining operations."}
