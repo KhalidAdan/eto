@@ -1302,3 +1302,12 @@
 {"run_id":"2026-12-19","cluster_hash":"12092ce25aad58e5","rank":7,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-19","cluster_hash":"4324d4f281b67246","rank":8,"balance_note":"No source labeled center or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-19","cluster_hash":"35bd33560319a51c","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"dropped","reason":"fewer than 2 fetched accounts (1)","fold_reason":"FAA whistleblower warns AI air traffic management system endangers public safety, risking millions of flights and lives."}
+{"run_id":"2026-12-20","cluster_hash":"c868e6a09eac08b8","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"2f2a154c6484d2ff","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"b5fff81e48fb7c2a","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"a789adb8dff4a15f","rank":4,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"b3f71b38ab84cc03","rank":5,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"ccb12e32164ad3bb","rank":6,"balance_note":"No source labeled lean-left or lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"b35273694d093745","rank":7,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"ee997d4a102435a2","rank":8,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-20","cluster_hash":"2b936a1388909cd2","rank":9,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":"U.S. bypassing Congress to send $7 billion in arms to Israel risks escalating regional tensions and undermining diplomatic efforts, with potential consequences for global security and international relations."}
