@@ -1320,3 +1320,12 @@
 {"run_id":"2026-12-21","cluster_hash":"97f2cd8118247202","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-21","cluster_hash":"3a91500f8c0d0e0d","rank":8,"balance_note":"No source labeled lean-left or lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-21","cluster_hash":"b91018d4556c1079","rank":9,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Contaminated water spill from Chile's Anglo American mine threatens public health and disrupts local communities, prompting emergency shutdown."}
+{"run_id":"2026-12-22","cluster_hash":"a2c596ced8d42c0e","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"11dc8763c3cdec1d","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"96d17f308ab35e02","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"cb6766ed68a7da7a","rank":4,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"cb79785ffbc5a280","rank":5,"balance_note":null,"status":"dropped","reason":"failed verification: word budget blown: 600 words (hard cap 420)","fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"76fc5c05f93fff99","rank":6,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"1342db1ec1b365d7","rank":7,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"cb03cb3ef2316306","rank":8,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-22","cluster_hash":"4a05b99e6c3d56ec","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"published","reason":null,"fold_reason":"Floods in Ecuador kill 19, displacing hundreds and straining healthcare resources amid El Niño-driven disasters."}
