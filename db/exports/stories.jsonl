@@ -1329,3 +1329,12 @@
 {"run_id":"2026-12-22","cluster_hash":"1342db1ec1b365d7","rank":7,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-22","cluster_hash":"cb03cb3ef2316306","rank":8,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-22","cluster_hash":"4a05b99e6c3d56ec","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"published","reason":null,"fold_reason":"Floods in Ecuador kill 19, displacing hundreds and straining healthcare resources amid El Niño-driven disasters."}
+{"run_id":"2026-12-23","cluster_hash":"0e77e2c96476eacf","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"d8ceae8f1ff1b808","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"19bfe2fec8d3f7c0","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"aba120b6e60d8af6","rank":4,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"c11f5278c3201397","rank":5,"balance_note":null,"status":"dropped","reason":"failed verification: word budget blown: 509 words (hard cap 420)","fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"46284ba35d3c0d3b","rank":6,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"97eb8f44923322bc","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"df1620ce451f0bfb","rank":8,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-23","cluster_hash":"949a111b670dab7a","rank":9,"balance_note":"No source labeled center or lean-left or left covered this story.","status":"published","reason":null,"fold_reason":"Thousands of seniors in New York lose access to essential adult daycare services, risking their health and safety as federal funding is abruptly cut."}
