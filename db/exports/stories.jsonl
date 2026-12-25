@@ -1346,3 +1346,12 @@
 {"run_id":"2026-12-24","cluster_hash":"ff9df09a04052ed9","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-24","cluster_hash":"5746c855cc941b87","rank":7,"balance_note":"No source labeled lean-left or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-24","cluster_hash":"c8f366bcdfb6cb82","rank":8,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"6b1dfa955707792e","rank":1,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"12d78ca6526d2809","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"382320b83ad2462d","rank":3,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"de03de282a5d8393","rank":4,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"f9389df2ddcf6956","rank":5,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"d617f39e4596020c","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"f08372cf6ff88957","rank":7,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"4641879c9bbd2d15","rank":8,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-25","cluster_hash":"e3b328818a654eef","rank":9,"balance_note":"No source labeled center or lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Death toll from Nepal flood disaster rises to 4,568, leaving survivors with no money, homes, or hope for recovery."}
