@@ -1355,3 +1355,12 @@
 {"run_id":"2026-12-25","cluster_hash":"f08372cf6ff88957","rank":7,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-25","cluster_hash":"4641879c9bbd2d15","rank":8,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-25","cluster_hash":"e3b328818a654eef","rank":9,"balance_note":"No source labeled center or lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Death toll from Nepal flood disaster rises to 4,568, leaving survivors with no money, homes, or hope for recovery."}
+{"run_id":"2026-12-27","cluster_hash":"f6d99bab4e2954b9","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"53f74295071f5423","rank":2,"balance_note":null,"status":"dropped","reason":"failed verification: word budget blown: 443 words (hard cap 420)","fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"ce080c67f650137c","rank":3,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"8c4134542c16b133","rank":4,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"844b1301b2e2b898","rank":5,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"759910f25b4ae3a9","rank":6,"balance_note":"No source labeled lean-left or lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"89fab7b230504204","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"21160f72860e62ee","rank":8,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-27","cluster_hash":"ac629658c563b0ef","rank":9,"balance_note":"No source labeled center or lean-left or left covered this story.","status":"published","reason":null,"fold_reason":"Medicare price cuts for Ozempic, Wegovy, and GLPs will directly reduce out-of-pocket costs for millions of patients, improving access to life-saving diabetes medications."}
