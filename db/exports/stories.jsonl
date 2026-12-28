@@ -1364,3 +1364,12 @@
 {"run_id":"2026-12-27","cluster_hash":"89fab7b230504204","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-27","cluster_hash":"21160f72860e62ee","rank":8,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-27","cluster_hash":"ac629658c563b0ef","rank":9,"balance_note":"No source labeled center or lean-left or left covered this story.","status":"published","reason":null,"fold_reason":"Medicare price cuts for Ozempic, Wegovy, and GLPs will directly reduce out-of-pocket costs for millions of patients, improving access to life-saving diabetes medications."}
+{"run_id":"2026-12-28","cluster_hash":"dd78fd4aa42f6276","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"f1e0938764b68635","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"78c287841761cff9","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"4d6fcf6b1d155f94","rank":4,"balance_note":"No source labeled left or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"e6cb50afcf9c2b66","rank":5,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"f5a184560b15bf89","rank":6,"balance_note":"No source labeled lean-right covered this story.","status":"dropped","reason":"failed verification: word budget blown: 469 words (hard cap 420)","fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"5356e6dc181837c2","rank":7,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"67c73c22614ae21f","rank":8,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2026-12-28","cluster_hash":"0a50b9884533f316","rank":9,"balance_note":"No source labeled lean-right or left or right covered this story.","status":"published","reason":null,"fold_reason":"Ebola outbreak surpasses 7,000 deaths in DR Congo, straining healthcare systems and threatening regional stability."}
