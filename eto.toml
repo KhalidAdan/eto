@@ -19,7 +19,9 @@ accent = "#7f1d1d"
 constitution_url = "https://github.com/KhalidAdan/eto/blob/main/docs/NORTH-STAR.md"
 
 [models]
-ollama_url = "http://localhost:11434"
+# The paper's own model server, which run-eto.ps1 starts for each print and
+# stops afterwards. Not 11434: that one belongs to the Ollama app.
+ollama_url = "http://localhost:11435"
 match = "qwen3:4b-instruct"
 composite = "qwen3:8b"
 composite_num_ctx = 8192

@@ -3,11 +3,13 @@
 # Runs from Task Scheduler ("eto-morning-edition") daily at 5:30 with hourly
 # retries until 11:30, plus at logon so a missed morning (overnight update
 # reboot, machine asleep) catches up as soon as someone is back at the desk.
-# Safe to fire any number of times: if today's edition already exists it exits
-# immediately, and every pipeline stage resumes from the journal, so a retry
-# only redoes the work that failed.
+# Safe to fire any number of times: if today's edition already reached the
+# newsstand it exits immediately, one that printed but never got there is
+# picked up from that point, and every pipeline stage resumes from the
+# journal, so a retry only redoes the work that failed.
 #
-# Logs: logs\paperboy-YYYY-MM-DD.log (gitignored).
+# Logs: logs\paperboy-YYYY-MM-DD.log and, for the model server,
+# logs\ollama-YYYY-MM-DD-HHmmss.log (gitignored).
 
 $repo = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $repo
@@ -16,10 +18,15 @@ New-Item -ItemType Directory -Force (Join-Path $repo "logs") | Out-Null
 $log = Join-Path $repo "logs\paperboy-$today.log"
 function Write-Log($m) { "$(Get-Date -Format HH:mm:ss) $m" | Add-Content $log }
 
-if (Test-Path (Join-Path $repo "archive\$today.md")) {
+# Published means the edition is in what was pushed, not just on this disk. On
+# 2027-01-01 the page build failed after the edition was written, and every
+# retry saw the file and stopped.
+& cmd /c "git cat-file -e origin/main:archive/$today.md 2>nul"
+if ($LASTEXITCODE -eq 0) {
     Write-Log "edition already published; nothing to do"
     exit 0
 }
+$printed = Test-Path (Join-Path $repo "archive\$today.md")
 
 # The logon trigger fires whenever someone signs in; before 5:30 that would
 # print the morning edition on last night's news.
@@ -28,7 +35,16 @@ if ((Get-Date).TimeOfDay -lt [TimeSpan]"05:30") {
     exit 0
 }
 
-Write-Log "=== paperboy run starting"
+$free = (Get-PSDrive C, E -ErrorAction SilentlyContinue | ForEach-Object { "$($_.Name): $([int]($_.Free / 1MB)) MB" }) -join ", "
+Write-Log "=== paperboy run starting (free: $free)"
+
+# Scratch files stay on the paper's own drive. C: runs full, and npm stops
+# when it can't write its log there: the 2027-01-01 edition.
+$scratch = Join-Path $repo "logs\tmp"
+New-Item -ItemType Directory -Force $scratch | Out-Null
+$env:TEMP = $scratch
+$env:TMP = $scratch
+$env:npm_config_cache = Join-Path $repo "logs\npm-cache"
 
 # The press needs its model server (models live on E:, NORTH-STAR section 10),
 # and it needs that server on the GPU. On the CPU it judges ~0.4 pairs/s
@@ -36,12 +52,27 @@ Write-Log "=== paperboy run starting"
 # 2026-12-26 and 2026-12-27 missed editions. Ollama had been caught mid-update
 # with its CUDA files not yet copied, fell back to the CPU, and every retry
 # found it "already up".
+#
+# The paper runs its own server, on the port eto.toml names, and leaves the
+# Ollama app's alone. Its settings:
+# - one model at a time. The two together don't fit in 8 GB, and when Ollama
+#   misreads the free memory it loads both anyway: the 5:59 crash on 2027-01-01.
+# - no prompt cache. It took up to 8 GB of RAM, and listing it after every
+#   answer wrote 600 MB of log a day onto C:.
+# - no pruning, because the app shares the models folder.
 $env:OLLAMA_MODELS = "E:\ollama\models"
-$ollamaPort = 11434
-$ollamaUrl = "http://127.0.0.1:$ollamaPort"
-$judge = "qwen3:4b-instruct"
-$match = Select-String -Path (Join-Path $repo "eto.toml") -Pattern '^\s*match\s*=\s*"([^"]+)"' | Select-Object -First 1
-if ($match) { $judge = $match.Matches[0].Groups[1].Value }
+$env:OLLAMA_MAX_LOADED_MODELS = "1"
+$env:LLAMA_ARG_CACHE_RAM = "0"
+$env:OLLAMA_NOPRUNE = "1"
+function Read-Setting($pattern, $default) {
+    $found = Select-String -Path (Join-Path $repo "eto.toml") -Pattern $pattern | Select-Object -First 1
+    if ($found) { return $found.Matches[0].Groups[1].Value }
+    return $default
+}
+$ollamaPort = [int](Read-Setting '^\s*ollama_url\s*=\s*"[^"]*:(\d+)' 11434)
+$judge = Read-Setting '^\s*match\s*=\s*"([^"]+)"' "qwen3:4b-instruct"
+$env:OLLAMA_HOST = "127.0.0.1:$ollamaPort"
+$ollamaUrl = "http://$env:OLLAMA_HOST"
 
 function Wait-Ollama($seconds) {
     $until = (Get-Date).AddSeconds($seconds)
@@ -64,13 +95,15 @@ function Wait-OllamaUpdate {
     Start-Sleep -Seconds 10 # the installer relaunches the app on its way out
 }
 
-# The Ollama app keeps its own server running, so let it go first; start one
-# here only when there is no app to do it.
 function Start-Ollama {
-    if ((Get-Process "ollama app" -ErrorAction SilentlyContinue) -and (Wait-Ollama 90)) { return }
-    Write-Log "starting ollama serve"
-    Start-Process -WindowStyle Hidden "$env:LOCALAPPDATA\Programs\Ollama\ollama.exe" -ArgumentList "serve"
+    Write-Log "starting ollama serve on port $ollamaPort"
+    $serverLog = Join-Path $repo "logs\ollama-$(Get-Date -Format yyyy-MM-dd-HHmmss)"
+    Start-Process -WindowStyle Hidden "$env:LOCALAPPDATA\Programs\Ollama\ollama.exe" -ArgumentList "serve" `
+        -RedirectStandardError "$serverLog.log" -RedirectStandardOutput "$serverLog.out.log"
     Wait-Ollama 60 | Out-Null
+    Get-ChildItem (Join-Path $repo "logs") -Filter "ollama-*.log" |
+        Where-Object { $_.LastWriteTime -lt (Get-Date).AddDays(-7) } |
+        Remove-Item -Force -ErrorAction SilentlyContinue
 }
 
 function Stop-Ollama {
@@ -100,16 +133,6 @@ function Test-OllamaOnGpu {
     }
 }
 
-Wait-OllamaUpdate
-if (Wait-Ollama 5) { Write-Log "ollama already up" } else { Start-Ollama }
-if (-not (Test-OllamaOnGpu)) {
-    Write-Log "$judge is not on the GPU; restarting ollama"
-    Stop-Ollama
-    Start-Ollama
-    if (-not (Test-OllamaOnGpu)) { Write-Log "PRESS FAILED: $judge still not on the GPU"; exit 1 }
-}
-Write-Log "$judge is on the GPU"
-
 # npm is invoked via cmd /c on purpose: PowerShell resolves bare `npm` to
 # the npm.ps1 shim, which mangles arguments in scheduled, non-interactive
 # sessions ("Unknown command: pm" — the 2026-07-27 missed edition). cmd
@@ -119,8 +142,26 @@ function Invoke-Npm($npmArgs) {
     return $LASTEXITCODE
 }
 
-Write-Log "running the press (npm run dev)"
-if ((Invoke-Npm "run dev") -ne 0) { Write-Log "PRESS FAILED"; exit 1 }
+if ($printed) {
+    Write-Log "today's edition is printed but never reached the newsstand; picking up from there"
+} else {
+    # A server left over from a run that was cut off may be in any state.
+    Wait-OllamaUpdate
+    Stop-Ollama
+    Start-Ollama
+    if (-not (Test-OllamaOnGpu)) {
+        Write-Log "$judge is not on the GPU; restarting ollama"
+        Stop-Ollama
+        Start-Ollama
+        if (-not (Test-OllamaOnGpu)) { Write-Log "PRESS FAILED: $judge still not on the GPU"; Stop-Ollama; exit 1 }
+    }
+    Write-Log "$judge is on the GPU"
+
+    Write-Log "running the press (npm run dev)"
+    $pressed = Invoke-Npm "run dev"
+    Stop-Ollama
+    if ($pressed -ne 0) { Write-Log "PRESS FAILED"; exit 1 }
+}
 
 Write-Log "rendering the site (npm run render)"
 if ((Invoke-Npm "run render") -ne 0) { Write-Log "RENDER FAILED"; exit 1 }

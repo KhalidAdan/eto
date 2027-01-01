@@ -21,7 +21,9 @@ runs it at 5:30 with hourly retries until 11:30, and at logon. It prints
 (`npm run export`), commits and pushes the edition — which deploys `site/`
 to eto.news through `.github/workflows/deploy.yml` — then emails it
 (`npm run email`) and takes the backups. Every step resumes from the
-journal; firing it twice is safe.
+journal; firing it twice is safe. It also starts the paper's own model
+server for the print and stops it afterwards, so to print by hand, run
+`run-eto.ps1` rather than `npm run dev` alone.
 
 ## The editor's verbs
 
