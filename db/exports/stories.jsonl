@@ -1382,3 +1382,12 @@
 {"run_id":"2026-12-31","cluster_hash":"0c23191d9b6bb7e8","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-31","cluster_hash":"8334d89fbe700dd4","rank":8,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
 {"run_id":"2026-12-31","cluster_hash":"3787705716c45009","rank":9,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Avalanche kills at least 65 people in India's Kashmir region, devastating families and communities with no immediate escape from the deadly snowfall."}
+{"run_id":"2027-01-01","cluster_hash":"7c2d2291d5c505b6","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"e5513d9024c50c19","rank":2,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"647ba6a776807bf6","rank":3,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"adcd5cf14acbed37","rank":4,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"2ddb904dea109243","rank":5,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"3ea3d04e6876f3d9","rank":6,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"6b0e706a4c722137","rank":7,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"dd462812ec0e6c86","rank":8,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-01","cluster_hash":"b255fccbd822ae06","rank":9,"balance_note":"No source labeled lean-left or lean-right or left covered this story.","status":"published","reason":null,"fold_reason":"Potential flight cancellations and safety risks for millions of travelers due to Boeing 757 wing crack inspections."}
