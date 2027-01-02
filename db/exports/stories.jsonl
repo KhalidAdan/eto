@@ -1391,3 +1391,12 @@
 {"run_id":"2027-01-01","cluster_hash":"6b0e706a4c722137","rank":7,"balance_note":"No source labeled lean-right or left covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2027-01-01","cluster_hash":"dd462812ec0e6c86","rank":8,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
 {"run_id":"2027-01-01","cluster_hash":"b255fccbd822ae06","rank":9,"balance_note":"No source labeled lean-left or lean-right or left covered this story.","status":"published","reason":null,"fold_reason":"Potential flight cancellations and safety risks for millions of travelers due to Boeing 757 wing crack inspections."}
+{"run_id":"2027-01-02","cluster_hash":"6a30f10f06b52503","rank":1,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"f9e76031d4f54887","rank":2,"balance_note":"No source labeled lean-left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"158e3b7e200f2a14","rank":3,"balance_note":null,"status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"665bab7ae5374fe1","rank":4,"balance_note":"No source labeled right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"13e10203d039c269","rank":5,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"c0e081b7abd31bf5","rank":6,"balance_note":"No source labeled left covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"4e3f8aa43ebff98d","rank":7,"balance_note":"No source labeled lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"d5cd31258642a1e8","rank":8,"balance_note":"No source labeled center or lean-right covered this story.","status":"published","reason":null,"fold_reason":null}
+{"run_id":"2027-01-02","cluster_hash":"ad94c5d9d7c83f9a","rank":9,"balance_note":"No source labeled lean-right or right covered this story.","status":"published","reason":null,"fold_reason":"Over 40 deaths and dozens missing in Kashmir avalanche, highlighting urgent rescue challenges and loss of life in a remote region."}
